@@ -61,6 +61,10 @@ This package is the home for these APIs. Development and API design take place o
 
 Each algorithm has specific behavioral effects. For throwing effects these can either be if the sequence throws, does not throw, or rethrows errors. Sendability effects in some asynchronous sequences are conditional whereas others require the composed parts to all be sendable to satisfy a requirement of `Sendable`. The effects are [listed here](https://github.com/apple/swift-async-algorithms/blob/main/Sources/AsyncAlgorithms/AsyncAlgorithms.docc/Guides/Effects.md).
 
+### Interactive Demo
+There is an [interactive 'marbles' demo of the various algorithms](AsyncMarbles.html) 
+
+
 ## Adding Swift Async Algorithms as a Dependency
 
 To use the `AsyncAlgorithms` library in a SwiftPM project, 
